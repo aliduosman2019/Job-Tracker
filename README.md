@@ -17,3 +17,4 @@ Recharts
 '''bash
 npm install
 npm run dev
+https://job-tracker-mu-lake.vercel.app/
